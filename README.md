@@ -25,3 +25,13 @@ An interactive Power BI dashboard designed to analyze Electric Vehicle (EV) regi
 
 ## Project File
 The Power BI dashboard is available in this repository as a `.pbix` file.
+## Dashboard Screenshots
+
+### Overview
+![Overview](Screenshot%202026-12-08%20201902.png)
+
+### EV Registrations
+![Registrations](Screenshot%202026-12-08%20202144.png)
+
+### Charging Station Map
+![Charging Map](Screenshot%202026-12-08%20201952.png)
